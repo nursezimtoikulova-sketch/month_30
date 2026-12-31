@@ -1,0 +1,5 @@
+*.log
+*.part
+__pycache__/
+src-ar/tr.txt
+.vercel
